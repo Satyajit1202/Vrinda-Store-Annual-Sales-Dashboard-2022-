@@ -226,7 +226,7 @@ Together, these findings demonstrate how sales data can help businesses understa
 The following image provides a visual preview of the Vrinda Store Sales Dashboard.
 
 
-<img width="1722" height="927" alt="image" src="https://github.com/user-attachments/assets/38db97a5-32f2-4939-ba0d-a49756beb148" />
+<img width="1685" height="887" alt="image" src="https://github.com/user-attachments/assets/79b98d55-dedc-4438-9e38-b2b16b010a2b" />
 
 
 ## 11. Project Workflow
